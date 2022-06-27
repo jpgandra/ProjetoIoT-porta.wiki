@@ -1,15 +1,15 @@
-#include<WiFi.h> 
-#include<HTTPClient.h> 
-#include<ESP32Servo.h> 
-#include<LiquidCrystal_I2C.h> 
-const char* ssid = "Wokwi-GUEST"; 
-const char* password = ""; 
-const char* host = "api.thingspeak.com";  
-const String APIkeyWrite = "escrevaSuakeyWrite"; 
-const String APIkeyRead = "escrevaSuakeyRead"; 
-const String UltimosRESULTADOS = "1";  
-const String IDchannel = "1742489";  
-String urlread ="http://api.thingspeak.com/channels/"+IDchannel+"/feeds.json?api_key="+APIkeyRead+"&results="+UltimosRESULTADOS;  
+ #include<WiFi.h> 
+ #include<HTTPClient.h> 
+ #include<ESP32Servo.h> 
+ #include<LiquidCrystal_I2C.h> 
+ const char* ssid = "Wokwi-GUEST"; 
+ const char* password = ""; 
+ const char* host = "api.thingspeak.com";  
+ const String APIkeyWrite = "escrevaSuakeyWrite"; 
+ const String APIkeyRead = "escrevaSuakeyRead"; 
+ const String UltimosRESULTADOS = "1";  
+ const String IDchannel = "1742489";  
+ String urlread ="http://api.thingspeak.com/channels/"+IDchannel+"/feeds.json?api_key="+APIkeyRead+"&results="+UltimosRESULTADOS;  
 LiquidCrystal_I2C display(0x27, 16, 2);  
 Servo servo;
 int grauservo=90;
